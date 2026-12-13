@@ -2,7 +2,7 @@ import { TILES, TileId, WorldData } from '../types/game';
 import { TILE_PROPERTIES } from './items';
 
 /**
- * Fast 2D dynamic lighting engine for Terraria Web
+ * Fast 2D dynamic lighting engine for Pixel Frontier
  * Supports daylight propagation, torch point lights, and cavern pitch blackness
  */
 export function calculateLighting(

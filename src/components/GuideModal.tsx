@@ -29,7 +29,7 @@ export const GuideModal: React.FC<GuideModalProps> = ({ isOpen, onClose }) => {
             <span className="text-2xl">🧔</span>
             <div>
               <h2 className="text-sm font-bold font-pixel text-amber-300">嚮導的生存手冊 (Guide's Advice)</h2>
-              <p className="text-[11px] text-stone-400">「我是你的嚮導，我會告訴你如何在泰拉瑞亞世界生存！」</p>
+              <p className="text-[11px] text-stone-400">「我是你的嚮導，我會告訴你如何在方塊荒野生存！」</p>
             </div>
           </div>
           <button

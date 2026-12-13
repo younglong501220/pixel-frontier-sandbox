@@ -1,5 +1,5 @@
 /**
- * Procedural Web Audio API sound generator for Terraria Web
+ * Procedural Web Audio API sound generator for Pixel Frontier
  * Zero external audio dependencies - 100% reliable, zero network latency.
  */
 
@@ -380,7 +380,7 @@ class SoundSystem {
 
       // Note sequences based on active track
       if (this.currentTrack === 'day') {
-        // Cheerful Terraria surface feel: C major pentatonic bounce
+        // Cheerful surface feel: C major pentatonic bounce
         const notes = [261.63, 329.63, 392.0, 523.25, 440.0, 392.0, 329.63, 293.66];
         const bassNotes = [130.81, 0, 164.81, 0, 196.0, 0, 146.83, 0];
         const noteIdx = this.step % notes.length;

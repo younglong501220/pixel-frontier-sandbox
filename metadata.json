@@ -1,6 +1,5 @@
 {
-  "name": "Mini Terraria - 2D Sandbox Adventure",
-  "description": "A 2D pixel sandbox adventure inspired by Terraria with procedural terrain, mining, building, crafting, day-night cycle, slime & zombie monsters, torches, and boss battle.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "方塊荒野 Pixel Frontier - 2D 沙盒冒險",
+  "description": "原創 2D 像素沙盒冒險：程序生成地形、挖礦、建造、合成、日夜循環與史萊姆戰鬥。",
+  "requestFramePermissions": []
 }

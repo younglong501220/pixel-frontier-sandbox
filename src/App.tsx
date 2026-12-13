@@ -302,7 +302,7 @@ export default function App() {
         <div className="flex items-center gap-2">
           <span className="text-xl">🌳</span>
           <h1 className="text-xs font-bold text-amber-300 font-pixel tracking-wider">
-            MINI TERRARIA
+            PIXEL FRONTIER
           </h1>
           <span className="text-[11px] text-stone-400 font-retro hidden md:inline">
             · 2D 像素沙盒冒險
@@ -345,7 +345,7 @@ export default function App() {
           onBossStateChange={setBossHp}
         />
 
-        {/* Terraria HUD */}
+        {/* Frontier HUD */}
         <HUD
           player={playerStats}
           world={world}
