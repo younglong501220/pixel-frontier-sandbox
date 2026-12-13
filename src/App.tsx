@@ -87,7 +87,10 @@ export default function App() {
   const [isMuted, setIsMuted] = useState<boolean>(false);
   const [showLighting, setShowLighting] = useState<boolean>(true);
   const [zoom, setZoom] = useState<number>(1);
-  const [showMobileControls, setShowMobileControls] = useState<boolean>(false);
+  // 觸控裝置預設打開螢幕按鈕（原本要先找到開關才能在手機上玩）
+  const [showMobileControls, setShowMobileControls] = useState<boolean>(
+    () => typeof window !== 'undefined' && !!window.matchMedia?.('(pointer: coarse)').matches,
+  );
   const [saveToast, setSaveToast] = useState<string | null>(null);
 
   // Boss status indicator (if active)

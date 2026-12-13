@@ -33,3 +33,10 @@ canvas {
   background: #5d4a34;
 }
 
+
+/* 觸控裝置不顯示鍵盤操作說明；快捷欄捲動時不顯示捲軸 */
+@media (pointer: coarse) { .pf-kb-hint { display: none !important; } }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+/* 手機橫放：隱藏中間的時間／深度資訊，讓愛心與按鈕留在右上角，左下角留給方向鍵 */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 600px) { .pf-center { display: none !important; } }

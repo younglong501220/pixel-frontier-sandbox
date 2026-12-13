@@ -74,18 +74,19 @@ export const HUD: React.FC<HUDProps> = ({
 
   return (
     <div className="absolute inset-0 pointer-events-none p-3 flex flex-col justify-between select-none">
-      {/* Top Bar Header */}
-      <div className="flex items-start justify-between gap-4">
+      {/* Top Bar Header（手機上右側愛心與按鈕會換到下一排） */}
+      <div className="flex flex-wrap items-start justify-between gap-2 sm:gap-4">
         {/* Left: Hotbar */}
         <div className="flex flex-col gap-1.5 pointer-events-auto">
-          <div className="flex items-center gap-1.5 bg-black/60 p-1.5 rounded-lg border-2 border-[#54422e] backdrop-blur-xs">
+          {/* 快捷欄：手機上超出寬度時可左右滑動 */}
+          <div className="flex items-center gap-1.5 bg-black/60 p-1.5 rounded-lg border-2 border-[#54422e] backdrop-blur-xs max-w-[calc(100vw-24px)] overflow-x-auto no-scrollbar">
             {hotbar.slice(0, 8).map((item, idx) => {
               const isActive = idx === activeSlot;
               return (
                 <button
                   key={idx}
                   onClick={() => onSelectSlot(idx)}
-                  className={`relative w-11 h-11 flex flex-col items-center justify-center rounded transition-all cursor-pointer ${
+                  className={`relative shrink-0 w-11 h-11 flex flex-col items-center justify-center rounded transition-all cursor-pointer ${
                     isActive
                       ? 'bg-amber-400/20 border-2 border-amber-300 shadow-[0_0_8px_rgba(255,215,0,0.6)] scale-105'
                       : 'bg-stone-900/80 border-2 border-stone-700/80 hover:border-stone-500'
@@ -121,7 +122,7 @@ export const HUD: React.FC<HUDProps> = ({
         </div>
 
         {/* Center: Environment & Depth Info */}
-        <div className="hidden sm:flex flex-col items-center bg-black/60 px-3 py-1.5 rounded-lg border-2 border-[#54422e] text-xs font-retro text-stone-200 backdrop-blur-xs">
+        <div className="pf-center hidden sm:flex flex-col items-center bg-black/60 px-3 py-1.5 rounded-lg border-2 border-[#54422e] text-xs font-retro text-stone-200 backdrop-blur-xs">
           <div className="flex items-center gap-2">
             <span>{isDay ? '☀️ 白天' : '🌙 黑夜'}</span>
             <span className="text-amber-400 font-mono font-bold">{formattedTime}</span>
@@ -249,8 +250,8 @@ export const HUD: React.FC<HUDProps> = ({
         </div>
       )}
 
-      {/* Bottom Controls Helper Guide */}
-      <div className="self-center bg-black/65 px-4 py-1.5 rounded-lg border border-stone-800 text-stone-400 text-[11px] flex items-center gap-3 backdrop-blur-xs">
+      {/* Bottom Controls Helper Guide（鍵盤說明，觸控裝置上隱藏） */}
+      <div className="pf-kb-hint self-center bg-black/65 px-4 py-1.5 rounded-lg border border-stone-800 text-stone-400 text-[11px] flex items-center gap-3 backdrop-blur-xs">
         <span>
           <b className="text-amber-300">A/D</b> 移動
         </span>
